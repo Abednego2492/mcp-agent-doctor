@@ -1,0 +1,11 @@
+{
+  "name": "mcp-agent-doctor",
+  "version": "0.1.0",
+  "description": "Offline lint for local MCP tool manifests.",
+  "type": "module",
+  "bin": { "mcp-agent-doctor": "./bin/mcp-agent-doctor.js" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test", "demo": "node bin/mcp-agent-doctor.js --demo" },
+  "license": "MIT",
+  "files": ["bin", "src", "examples", "README.md", "LICENSE"]
+}

@@ -1,0 +1,21 @@
+{
+  "result": {
+    "tools": [
+      {
+        "name": "read_sample_note",
+        "description": "Looks up a sample note by topic in the synthetic demo catalog.",
+        "inputSchema": {
+          "type": "object",
+          "required": ["topic"],
+          "properties": { "topic": { "type": "string", "description": "Topic key to look up." } }
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        }
+      }
+    ]
+  }
+}
